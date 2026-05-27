@@ -1,0 +1,108 @@
+import { images } from './images'
+
+export const company = {
+  name: 'EVS',
+  fullName: 'Essential Vriddhi Security Services (OPS) Pvt Limited',
+  /** Use for display: EVS (Essential Vriddhi Security Services (OPS) Pvt Limited) */
+  brand: 'EVS (Essential Vriddhi Security Services (OPS) Pvt Limited)',
+  tagline: 'Your Trusted Security Partner',
+  phone: '+91 9175988924',
+  phoneTel: '+919175988924',
+  phoneLabel: 'Emergency Contact',
+  helplineTitle: 'Reach Our Services',
+  helplineSubtitle: 'Call us directly — 24/7 support for security & surveillance enquiries',
+  /** Official company email — all website forms deliver here */
+  officialEmail: 'evs.securityservices@gmail.com',
+  get email() {
+    return this.officialEmail
+  },
+  branchLabel: 'Branch Office',
+  address: 'H. No.-386, Panchvati, A. B. Road, Indore, Madhya Pradesh- 453771',
+  logo: '/evs-logo-v2.png',
+  founded: '1994',
+}
+
+export const heroSlides = [
+  {
+    id: 'guarding',
+    title: 'Manned Guarding',
+    description:
+      'EVS (Essential Vriddhi Security Services (OPS) Pvt Limited) delivers premium manned guarding with skilled professionals specializing in patrolling, access control, and surveillance.',
+    image: images.hero.guarding,
+    cta: 'Explore Security Services',
+    link: '/services#guarding',
+  },
+  {
+    id: 'fm',
+    title: 'Integrated Facilities Management',
+    description:
+      'End-to-end facility solutions for banking, hospitality, IT parks, retail, industrial sites, and residential complexes — one partner, complete operational excellence.',
+    image: images.hero.facilities,
+    cta: 'Facility Management',
+    link: '/services#facilities',
+  },
+  {
+    id: 'esurveillance',
+    title: 'E-Surveillance Services',
+    description:
+      'Advanced electronic surveillance with AI-enabled monitoring, remote command centres, and real-time incident response for 24/7 asset protection.',
+    image: images.hero.esurveillance,
+    cta: 'E-Surveillance Solutions',
+    link: '/services#esurveillance',
+  },
+]
+
+/** Phone numbers to reach each service line */
+export const serviceContacts = [
+  {
+    id: 'guarding',
+    title: 'Security Services',
+    description: 'Manned guarding, patrol & access control',
+    phone: '+91 9175988924',
+    phoneTel: '+919175988924',
+    availability: '24/7 Emergency Line',
+  },
+  {
+    id: 'facilities',
+    title: 'Facility Management',
+    description: 'IFM, housekeeping & campus operations',
+    phone: '+91 9175988924',
+    phoneTel: '+919175988924',
+    availability: 'Mon–Sat · 9 AM – 6 PM',
+  },
+  {
+    id: 'esurveillance',
+    title: 'E-Surveillance',
+    description: 'CCTV monitoring & command centre',
+    phone: '+91 9175988924',
+    phoneTel: '+919175988924',
+    availability: '24/7 Command Centre',
+  },
+]
+
+export const stats = [
+  { label: 'Unique Clients', value: 300, suffix: '+' },
+  { label: 'Employees Deployed', value: 20, suffix: '+' },
+  { label: 'Sites Secured', value: 50, suffix: '+' },
+  { label: 'Regional Offices', value: 20, suffix: '+' },
+  { label: 'Branches', value: 30, suffix: '+' },
+  { label: 'Districts Covered', value: 50, suffix: '+' },
+]
+
+export const highlights = [
+  {
+    title: 'Excellence Certified 2024–2025',
+    subtitle: 'Most Preferred Workplace',
+    detail: 'Awarded by National Workforce Council',
+  },
+  {
+    title: 'Zero Litigation',
+    subtitle: 'Compliant Workforce',
+    detail: 'Full adherence to labour laws and state security board regulations',
+  },
+  {
+    title: 'Pan-India Reach',
+    subtitle: 'Nationwide Coverage',
+    detail: '30+ branches, 20+ regional offices, and 24/7 command centres',
+  },
+]

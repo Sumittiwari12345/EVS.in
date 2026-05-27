@@ -1,0 +1,180 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Outfit', system-ui, sans-serif;
+  --color-evs-navy: #0c1f3d;
+  --color-evs-navy-light: #142a52;
+  --color-evs-navy-lighter: #1a3a6b;
+  --color-evs-gold: #d4a853;
+  --color-evs-gold-dark: #b8923f;
+  --color-evs-gold-light: #e8c48a;
+  --color-evs-teal: #0d9488;
+  --color-evs-teal-light: #14b8a6;
+  --color-evs-slate: #64748b;
+  --color-evs-cream: #f8f6f1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-slate-700 antialiased bg-white;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-evs-navy;
+    letter-spacing: -0.01em;
+  }
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold;
+  }
+  h2 {
+    @apply text-3xl md:text-4xl font-bold;
+  }
+  h3 {
+    @apply text-2xl md:text-3xl font-semibold;
+  }
+}
+
+@layer utilities {
+  /* Text Gradients */
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-evs-gold via-amber-300 to-evs-gold-light bg-clip-text text-transparent;
+  }
+  .text-gradient-teal {
+    @apply bg-gradient-to-r from-evs-teal to-evs-teal-light bg-clip-text text-transparent;
+  }
+
+  /* Spacing & Layout */
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-32;
+  }
+  .section-padding-tight {
+    @apply px-4 sm:px-6 lg:px-8 py-12 md:py-16 lg:py-20;
+  }
+
+  /* Forms */
+  .form-input {
+    @apply w-full px-5 py-3.5 rounded-xl border border-slate-200 bg-white text-slate-700 placeholder:text-slate-400 focus:border-evs-teal focus:ring-2 focus:ring-evs-teal/20 outline-none transition-all duration-200;
+  }
+  .form-input:focus {
+    @apply border-evs-teal shadow-lg shadow-evs-teal/10;
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 bg-evs-gold text-evs-navy font-semibold text-base tracking-wide hover:bg-evs-gold-dark hover:shadow-lg hover:shadow-evs-gold/25 transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 bg-evs-navy text-white font-semibold text-base tracking-wide hover:bg-evs-navy-light hover:shadow-lg transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 border-2 border-evs-gold text-evs-gold font-semibold text-base tracking-wide hover:bg-evs-gold hover:text-evs-navy transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+
+  /* Badges */
+  .badge-primary {
+    @apply inline-flex items-center gap-2 bg-evs-navy text-white px-5 py-2 rounded-full text-sm font-semibold shadow-md;
+  }
+  .badge-gold {
+    @apply inline-flex items-center gap-2 bg-evs-gold/20 text-evs-gold px-5 py-2 rounded-full text-sm font-semibold border border-evs-gold/30;
+  }
+
+  /* Cards */
+  .card-base {
+    @apply rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition-all duration-300;
+  }
+  .card-dark {
+    @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm hover:border-white/20 transition-all duration-300;
+  }
+
+  /* Divider */
+  .divider-gold {
+    @apply w-12 h-1 bg-gradient-to-r from-evs-gold via-amber-300 to-evs-gold-light rounded-full;
+  }
+}
+
+/* Animations */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(212, 168, 83, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(212, 168, 83, 0.5);
+  }
+}
+
+.image-shimmer {
+  background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+.glow {
+  animation: glow 3s ease-in-out infinite;
+}
+
+/* Keep scaled images sharp */
+.evs-sharp-img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

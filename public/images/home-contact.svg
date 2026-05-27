@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" fill="none">
+  <rect width="900" height="675" fill="#142a52"/>
+  <rect x="200" y="150" width="500" height="380" rx="16" fill="#0c1f3d" stroke="#d4a853" stroke-width="3"/>
+  <line x1="250" y1="230" x2="650" y2="230" stroke="#1e3a5f" stroke-width="8" stroke-linecap="round"/>
+  <line x1="250" y1="300" x2="550" y2="300" stroke="#1e3a5f" stroke-width="8" stroke-linecap="round"/>
+  <line x1="250" y1="370" x2="600" y2="370" stroke="#1e3a5f" stroke-width="8" stroke-linecap="round"/>
+  <rect x="250" y="430" width="180" height="50" rx="25" fill="#d4a853"/>
+  <text x="450" y="580" text-anchor="middle" fill="#d4a853" font-family="Arial,sans-serif" font-size="20" font-weight="700">GET IN TOUCH</text>
+</svg>
