@@ -27,9 +27,9 @@ export const images = {
     contact: local('ai-event-security-evs-uniform.png'),
   },
   service: {
-    guarding: local('ai-hero-guarding-evs-uniform.png'),
-    facilities: local('ai-hero-facilities-evs-uniform.png'),
-    esurveillance: local('ai-hero-cctv-evs-uniform.png'),
+    guarding: local('service-guarding-premium.png'),
+    facilities: local('service-facilities-premium.png'),
+    esurveillance: local('service-esurveillance-premium.png'),
     /** Internet backup for service pages */
     remote: {
       guarding: remote('1521791136064-7986c2920216', 900),

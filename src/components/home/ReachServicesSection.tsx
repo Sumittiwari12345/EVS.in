@@ -1,7 +1,15 @@
 import { motion } from 'framer-motion'
 import { Headphones, Phone } from 'lucide-react'
+import { images } from '../../data/images'
 import { company, serviceContacts } from '../../data/site'
+import { AnimatedImage } from '../ui/AnimatedImage'
 import { SectionHeading } from '../ui/SectionHeading'
+
+const serviceImages: Record<string, string> = {
+  guarding: images.service.guarding,
+  facilities: images.service.facilities,
+  esurveillance: images.service.esurveillance,
+}
 
 export function ReachServicesSection() {
   return (
@@ -25,20 +33,32 @@ export function ReachServicesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.08 }}
-              className="group block rounded-2xl bg-white/5 border border-white/10 p-6 hover:bg-white/10 hover:border-evs-gold/40 transition-all"
+              className="group block overflow-hidden rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-evs-gold/40 hover:-translate-y-1 transition-all shadow-xl shadow-black/10"
             >
-              <div className="w-12 h-12 rounded-xl bg-evs-gold/20 flex items-center justify-center mb-4 group-hover:bg-evs-gold/30 transition-colors">
-                <Phone className="w-6 h-6 text-evs-gold" />
+              <div className="relative aspect-[16/10] overflow-hidden">
+                <AnimatedImage
+                  src={serviceImages[item.id] ?? images.service.guarding}
+                  alt={item.title}
+                  wrapperClassName="absolute inset-0 h-full w-full bg-evs-navy"
+                  className="scale-105 group-hover:scale-110 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-evs-navy via-evs-navy/35 to-transparent" />
+                <div className="absolute left-5 bottom-5 w-12 h-12 rounded-xl bg-evs-gold/90 flex items-center justify-center shadow-lg shadow-black/20">
+                  <Phone className="w-6 h-6 text-evs-navy" />
+                </div>
               </div>
-              <h3 className="font-display font-bold text-lg text-white mb-1">{item.title}</h3>
-              <p className="text-slate-200 text-sm mb-4 font-medium">{item.description}</p>
-              <p className="text-2xl font-display font-bold text-evs-gold tracking-wide group-hover:scale-[1.02] transition-transform origin-left">
-                {item.phone}
-              </p>
-              <p className="text-xs text-slate-500 mt-2 uppercase tracking-wider">{item.availability}</p>
-              <span className="inline-block mt-4 text-sm font-medium text-evs-teal group-hover:text-white transition-colors">
-                Tap to call →
-              </span>
+
+              <div className="p-6">
+                <h3 className="font-display font-bold text-xl text-white mb-1">{item.title}</h3>
+                <p className="text-slate-200 text-sm mb-4 font-medium">{item.description}</p>
+                <p className="text-2xl font-display font-bold text-evs-gold tracking-wide group-hover:scale-[1.02] transition-transform origin-left">
+                  {item.phone}
+                </p>
+                <p className="text-xs text-slate-400 mt-2 uppercase tracking-wider">{item.availability}</p>
+                <span className="inline-block mt-4 text-sm font-medium text-evs-teal group-hover:text-white transition-colors">
+                  Tap to call -&gt;
+                </span>
+              </div>
             </motion.a>
           ))}
         </div>

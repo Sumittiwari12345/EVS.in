@@ -26,7 +26,7 @@ export function MainHero() {
             <div className="flex flex-wrap gap-3 mb-6">
               <span className="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full text-sm font-medium text-evs-navy shadow-sm border border-slate-100">
                 <Award className="w-4 h-4 text-evs-gold" />
-                Most Preferred Workplace 2024–2025
+                Most Preferred Workplace 2025-2026
               </span>
               <span className="inline-flex items-center gap-2 bg-evs-navy text-white px-4 py-2 rounded-full text-sm font-medium">
                 <ShieldCheck className="w-4 h-4 text-evs-gold" />

@@ -91,7 +91,7 @@ export const stats = [
 
 export const highlights = [
   {
-    title: 'Excellence Certified 2024–2025',
+    title: 'Excellence Certified 2025-2026',
     subtitle: 'Most Preferred Workplace',
     detail: 'Awarded by National Workforce Council',
   },
