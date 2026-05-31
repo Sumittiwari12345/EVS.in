@@ -6,7 +6,7 @@ export const company = {
   /** Use for display: EVS (Essential Vriddhi Security Services (OPC) Private Limited) */
   brand: 'EVS (Essential Vriddhi Security Services (OPC) Private Limited)',
   tagline: 'Your Trusted Security Partner',
-  phone: '+91 9789727788',
+  phone: '+91 9789727788 / +91 9175988924',
   phoneTel: '+919789727788',
   phoneLabel: 'Emergency Contact',
   helplineTitle: 'Reach Our Services',
@@ -19,7 +19,7 @@ export const company = {
   branchLabel: 'Corporate Office',
   address: '411, ChennaNayak Paliya, Near Nagsandra Metro Station, Tumkur Road, Banglore, Karnakta-560073',
   logo: '/evs-logo-v2.png',
-  founded: '1994',
+  founded: '1999',
 }
 
 export const heroSlides = [
@@ -58,7 +58,7 @@ export const serviceContacts = [
     id: 'guarding',
     title: 'Security Services',
     description: 'Manned guarding, patrol & access control',
-    phone: '+91 9789727788',
+    phone: '+91 9789727788 / +91 9175988924',
     phoneTel: '+919789727788',
     availability: '24/7 Emergency Line',
   },
@@ -66,7 +66,7 @@ export const serviceContacts = [
     id: 'facilities',
     title: 'Facility Management',
     description: 'IFM, housekeeping & campus operations',
-    phone: '+91 9789727788',
+    phone: '+91 9789727788 / +91 9175988924',
     phoneTel: '+919789727788',
     availability: 'Mon–Sat · 9 AM – 6 PM',
   },
@@ -74,7 +74,7 @@ export const serviceContacts = [
     id: 'esurveillance',
     title: 'E-Surveillance',
     description: 'CCTV monitoring & command centre',
-    phone: '+91 9789727788',
+    phone: '+91 9789727788 / +91 9175988924',
     phoneTel: '+919789727788',
     availability: '24/7 Command Centre',
   },
@@ -82,11 +82,11 @@ export const serviceContacts = [
 
 export const stats = [
   { label: 'Unique Clients', value: 300, suffix: '+' },
-  { label: 'Employees Deployed', value: 20, suffix: '+' },
-  { label: 'Sites Secured', value: 50, suffix: '+' },
+  { label: 'Employees Deployed', value: 400, suffix: '+' },
+  { label: 'Sites Secured', value: 6000, suffix: '+' },
   { label: 'Regional Offices', value: 20, suffix: '+' },
-  { label: 'Branches', value: 30, suffix: '+' },
-  { label: 'Districts Covered', value: 50, suffix: '+' },
+  { label: 'Branches', value: 10, suffix: '+' },
+  { label: 'Districts Covered', value: 230, suffix: '+' },
 ]
 
 export const highlights = [
@@ -103,6 +103,6 @@ export const highlights = [
   {
     title: 'Pan-India Reach',
     subtitle: 'Nationwide Coverage',
-    detail: '30+ branches, 20+ regional offices, and 24/7 command centres',
+    detail: '10+ branches, 20+ regional offices, and 24/7 command centres',
   },
 ]
