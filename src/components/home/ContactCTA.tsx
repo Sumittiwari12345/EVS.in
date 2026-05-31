@@ -1,9 +1,9 @@
-import { useState, type FormEvent } from 'react'
 import { motion } from 'framer-motion'
-import { company, stats } from '../../data/site'
+import { useState, type FormEvent } from 'react'
 import { images } from '../../data/images'
-import { AnimatedImage } from '../ui/AnimatedImage'
+import { company, stats } from '../../data/site'
 import { contactInbox, submitContactForm } from '../../lib/submitContactForm'
+import { AnimatedImage } from '../ui/AnimatedImage'
 import { Button } from '../ui/Button'
 import { SectionHeading } from '../ui/SectionHeading'
 
@@ -48,7 +48,7 @@ export function ContactCTA() {
               alt="Business consultation"
               wrapperClassName="absolute inset-0 w-full h-full"
             />
-            <div className="absolute inset-0 bg-evs-navy/50 flex items-center justify-center p-8">
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/10 to-black/60 backdrop-blur-sm flex items-center justify-center p-8">
               <div className="text-center text-white">
                 <p className="text-evs-gold font-bold uppercase tracking-widest text-sm mb-2">
                   Looking for the best in business?
