@@ -10,26 +10,26 @@ const remote = (id: string, w = 1200) =>
 
 export const images = {
   hero: {
-    guarding: local('ai-hero-guarding.png'),
-    facilities: local('ai-hero-facilities.png'),
-    esurveillance: local('ai-hero-cctv.png'),
+    guarding: local('ai-hero-guarding-evs-uniform.png'),
+    facilities: local('ai-hero-facilities-evs-uniform.png'),
+    esurveillance: local('ai-hero-cctv-evs-uniform.png'),
   },
   home: {
-    main: local('ai-home-team.png'),
-    contact: local('ai-event-security.png'),
+    main: local('ai-home-team-evs-uniform.png'),
+    contact: local('ai-event-security-evs-uniform.png'),
   },
   pages: {
-    about: local('ai-home-team.png'),
-    aboutTech: local('ai-hero-cctv.png'),
-    services: local('ai-hero-facilities.png'),
+    about: local('ai-home-team-evs-uniform.png'),
+    aboutTech: local('ai-hero-cctv-evs-uniform.png'),
+    services: local('ai-hero-facilities-evs-uniform.png'),
     industries: local('industry-banking.jpg'),
-    career: local('ai-home-team.png'),
-    contact: local('ai-event-security.png'),
+    career: local('ai-home-team-evs-uniform.png'),
+    contact: local('ai-event-security-evs-uniform.png'),
   },
   service: {
-    guarding: local('ai-hero-guarding.png'),
-    facilities: local('ai-hero-facilities.png'),
-    esurveillance: local('ai-hero-cctv.png'),
+    guarding: local('ai-hero-guarding-evs-uniform.png'),
+    facilities: local('ai-hero-facilities-evs-uniform.png'),
+    esurveillance: local('ai-hero-cctv-evs-uniform.png'),
     /** Internet backup for service pages */
     remote: {
       guarding: remote('1521791136064-7986c2920216', 900),
