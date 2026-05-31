@@ -48,18 +48,6 @@ export function ContactCTA() {
               alt="Business consultation"
               wrapperClassName="absolute inset-0 w-full h-full"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/10 to-black/60 backdrop-blur-sm flex items-center justify-center p-8">
-              <div className="text-center text-white">
-                <p className="text-evs-gold font-bold uppercase tracking-widest text-sm mb-2">
-                  Looking for the best in business?
-                </p>
-                <h3 className="text-3xl md:text-4xl font-bold">
-                  Securing Infrastructure.
-                  <br />
-                  Ensuring Peace of Mind.
-                </h3>
-              </div>
-            </div>
           </div>
 
           <div>
