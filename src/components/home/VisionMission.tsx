@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Target, Compass } from 'lucide-react'
+import { Compass, Target } from 'lucide-react'
 import { Button } from '../ui/Button'
 
 export function VisionMission() {
@@ -17,8 +17,7 @@ export function VisionMission() {
           <Compass className="w-10 h-10 text-evs-gold mb-4" />
           <h3 className="text-2xl font-bold text-white mb-4">Vision</h3>
           <p className="text-slate-300 leading-relaxed">
-            To be the most trusted partner for integrated security and facilities management
-            services across India and emerging markets.
+            To set the benchmark for security excellence by providing world-class protection services that inspire confidence, ensure safety, and enable organizations to operate without compromise.
           </p>
         </motion.div>
 
@@ -31,9 +30,7 @@ export function VisionMission() {
           <Target className="w-10 h-10 text-evs-gold mb-4" />
           <h3 className="text-2xl font-bold text-white mb-4">Mission</h3>
           <p className="text-slate-300 leading-relaxed">
-            Committed to delivering world-class services utilizing the latest technology with a
-            culture of integrity, innovation, and professionalism — enabling clients to focus on
-            their core business.
+            Our mission is to provide an outstanding level of service, excellence and expertise in the Security and Integrated Facility Management Services to our clients. To always bear in mind that behind every transaction, there is always a person or family involved. To act in the best interest of our clients at all times, by offering unquestionable ethics on all transactions and to develop long-lasting relationships with our clients by offering exceptional service and utmost customer satisfaction.
           </p>
         </motion.div>
       </div>

@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion'
-import { PageHero } from '../components/ui/PageHero'
-import { SectionHeading } from '../components/ui/SectionHeading'
-import { Button } from '../components/ui/Button'
-import { services } from '../data/services'
 import { CheckCircle2, Phone } from 'lucide-react'
 import { ReachServicesSection } from '../components/home/ReachServicesSection'
-import { serviceContacts } from '../data/site'
-import { images } from '../data/images'
 import { AnimatedImage } from '../components/ui/AnimatedImage'
+import { Button } from '../components/ui/Button'
+import { PageHero } from '../components/ui/PageHero'
+import { SectionHeading } from '../components/ui/SectionHeading'
+import { images } from '../data/images'
+import { services } from '../data/services'
+import { serviceContacts } from '../data/site'
 
 const serviceImages: Record<string, string> = {
   guarding: images.service.guarding,
@@ -49,10 +49,10 @@ export function ServicesPage() {
                 </div>
                 <h2 className="text-3xl font-bold text-evs-navy mb-2">{service.title}</h2>
                 <p className="text-evs-teal font-medium mb-4">{service.subtitle}</p>
-                <p className="text-evs-slate leading-relaxed mb-6">{service.description}</p>
+                <p className="text-evs-slate leading-relaxed mb-6 font-medium">{service.description}</p>
                 <ul className="space-y-3 mb-8">
                   {service.features.map((feature) => (
-                    <li key={feature} className="flex items-center gap-3 text-evs-navy">
+                    <li key={feature} className="flex items-center gap-3 text-evs-navy font-medium">
                       <CheckCircle2 className="w-5 h-5 text-evs-teal shrink-0" />
                       {feature}
                     </li>

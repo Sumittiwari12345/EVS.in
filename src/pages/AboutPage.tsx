@@ -1,14 +1,14 @@
 import { motion } from 'framer-motion'
+import { AnimatedImage } from '../components/ui/AnimatedImage'
+import { Button } from '../components/ui/Button'
 import { PageHero } from '../components/ui/PageHero'
 import { SectionHeading } from '../components/ui/SectionHeading'
-import { Button } from '../components/ui/Button'
-import { company, highlights } from '../data/site'
 import { images } from '../data/images'
-import { AnimatedImage } from '../components/ui/AnimatedImage'
+import { company, highlights } from '../data/site'
 
 const leadership = [
   { name: 'Arvind Singh Chauhan', role: 'Chief Operating Officer', bio: 'Driving operational excellence, compliance, and client satisfaction at scale.' },
-  { name: 'Moni Singh', role: 'Managing Director', bio: 'Leading EVS with vision, strategy, and commitment to nationwide security excellence.' },
+  { name: 'Maj. Moni Singh (Retd)', role: 'Managing Director', bio: 'Leading EVS with vision, strategy, and commitment to nationwide security excellence.' },
   { name: 'Ravi Mishra', role: 'Managing Director', bio: 'Overseeing operations and ensuring service delivery across all secured sites.' },
 ]
 
@@ -49,15 +49,13 @@ export function AboutPage() {
           <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
             <h3 className="text-2xl font-bold text-evs-navy mb-4">Vision</h3>
             <p className="text-evs-slate leading-relaxed">
-              To be the most trusted partner for integrated security and facilities management
-              services — setting the benchmark for professionalism, compliance, and client outcomes.
+              To set the benchmark for security excellence by providing world-class protection services that inspire confidence, ensure safety, and enable organizations to operate without compromise.
             </p>
           </div>
           <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
             <h3 className="text-2xl font-bold text-evs-navy mb-4">Mission</h3>
             <p className="text-evs-slate leading-relaxed">
-              Deliver world-class services using the latest technology with integrity, innovation,
-              and the highest compliance standards — so clients can focus on their core business.
+              Our mission is to provide an outstanding level of service, excellence and expertise in the Security and Integrated Facility Management Services to our clients. To always bear in mind that behind every transaction, there is always a person or family involved. To act in the best interest of our clients at all times, by offering unquestionable ethics on all transactions and to develop long-lasting relationships with our clients by offering exceptional service and utmost customer satisfaction.
             </p>
           </div>
         </div>
@@ -76,7 +74,12 @@ export function AboutPage() {
               className="bg-evs-cream rounded-2xl p-8 text-center border border-slate-100"
             >
               <div className="w-20 h-20 rounded-full bg-evs-navy mx-auto mb-4 flex items-center justify-center text-evs-gold font-display font-bold text-2xl">
-                {person.name.split(' ').map((n) => n[0]).join('')}
+                {person.name
+                  .split(' ')
+                  .map((word) => word.replace(/[^A-Za-z]/g, ''))
+                  .filter(Boolean)
+                  .map((word) => word[0])
+                  .join('')}
               </div>
               <h4 className="font-bold text-evs-navy text-lg">{person.name}</h4>
               <p className="text-evs-teal text-sm font-medium mb-3">{person.role}</p>
@@ -92,7 +95,7 @@ export function AboutPage() {
             <SectionHeading
               eyebrow="Technology"
               title="Innovation & Technology"
-              subtitle="AI-enabled surveillance, digital patrol logs, and centralized incident management."
+              subtitle=" digital patrol logs, and centralized incident management."
               light
               align="left"
             />

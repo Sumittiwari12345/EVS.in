@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Phone, Headphones } from 'lucide-react'
+import { Headphones, Phone } from 'lucide-react'
 import { company, serviceContacts } from '../../data/site'
 import { SectionHeading } from '../ui/SectionHeading'
 
@@ -31,7 +31,7 @@ export function ReachServicesSection() {
                 <Phone className="w-6 h-6 text-evs-gold" />
               </div>
               <h3 className="font-display font-bold text-lg text-white mb-1">{item.title}</h3>
-              <p className="text-slate-400 text-sm mb-4">{item.description}</p>
+              <p className="text-slate-200 text-sm mb-4 font-medium">{item.description}</p>
               <p className="text-2xl font-display font-bold text-evs-gold tracking-wide group-hover:scale-[1.02] transition-transform origin-left">
                 {item.phone}
               </p>

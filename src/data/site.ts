@@ -2,12 +2,12 @@ import { images } from './images'
 
 export const company = {
   name: 'EVS',
-  fullName: 'Essential Vriddhi Security Services (OPS) Pvt Limited',
-  /** Use for display: EVS (Essential Vriddhi Security Services (OPS) Pvt Limited) */
-  brand: 'EVS (Essential Vriddhi Security Services (OPS) Pvt Limited)',
+  fullName: 'Essential Vriddhi Security Services (OPC) Private Limited',
+  /** Use for display: EVS (Essential Vriddhi Security Services (OPC) Private Limited) */
+  brand: 'EVS (Essential Vriddhi Security Services (OPC) Private Limited)',
   tagline: 'Your Trusted Security Partner',
-  phone: '+91 9175988924',
-  phoneTel: '+919175988924',
+  phone: '+91 9789727788',
+  phoneTel: '+919789727788',
   phoneLabel: 'Emergency Contact',
   helplineTitle: 'Reach Our Services',
   helplineSubtitle: 'Call us directly — 24/7 support for security & surveillance enquiries',
@@ -16,8 +16,8 @@ export const company = {
   get email() {
     return this.officialEmail
   },
-  branchLabel: 'Branch Office',
-  address: 'H. No.-386, Panchvati, A. B. Road, Indore, Madhya Pradesh- 453771',
+  branchLabel: 'Corporate Office',
+  address: '411, ChennaNayak Paliya, Near Nagsandra Metro Station, Tumkur Road, Banglore, Karnakta-560073',
   logo: '/evs-logo-v2.png',
   founded: '1994',
 }
@@ -27,7 +27,7 @@ export const heroSlides = [
     id: 'guarding',
     title: 'Manned Guarding',
     description:
-      'EVS (Essential Vriddhi Security Services (OPS) Pvt Limited) delivers premium manned guarding with skilled professionals specializing in patrolling, access control, and surveillance.',
+      'EVS (Essential Vriddhi Security Services (OPC) Private Limited) delivers premium manned guarding with skilled professionals specializing in patrolling, access control, and surveillance.',
     image: images.hero.guarding,
     cta: 'Explore Security Services',
     link: '/services#guarding',
@@ -58,24 +58,24 @@ export const serviceContacts = [
     id: 'guarding',
     title: 'Security Services',
     description: 'Manned guarding, patrol & access control',
-    phone: '+91 9175988924',
-    phoneTel: '+919175988924',
+    phone: '+91 9789727788',
+    phoneTel: '+919789727788',
     availability: '24/7 Emergency Line',
   },
   {
     id: 'facilities',
     title: 'Facility Management',
     description: 'IFM, housekeeping & campus operations',
-    phone: '+91 9175988924',
-    phoneTel: '+919175988924',
+    phone: '+91 9789727788',
+    phoneTel: '+919789727788',
     availability: 'Mon–Sat · 9 AM – 6 PM',
   },
   {
     id: 'esurveillance',
     title: 'E-Surveillance',
     description: 'CCTV monitoring & command centre',
-    phone: '+91 9175988924',
-    phoneTel: '+919175988924',
+    phone: '+91 9789727788',
+    phoneTel: '+919789727788',
     availability: '24/7 Command Centre',
   },
 ]

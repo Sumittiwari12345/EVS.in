@@ -1,6 +1,6 @@
 # EVS Website
 
-Production-ready corporate website for **EVS (Essential Vriddhi Security Services (OPS) Pvt Limited)**.
+Production-ready corporate website for **EVS (Essential Vriddhi Security Services (OPC) Private Limited)**.
 
 ## Architecture
 
