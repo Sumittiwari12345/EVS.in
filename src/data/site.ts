@@ -82,10 +82,10 @@ export const serviceContacts = [
 
 export const stats = [
   { label: 'Unique Clients', value: 300, suffix: '+' },
-  { label: 'Employees Deployed', value: 400, suffix: '+' },
+  { label: 'Employees Deployed', value: 4000, suffix: '+' },
   { label: 'Sites Secured', value: 6000, suffix: '+' },
-  { label: 'Regional Offices', value: 20, suffix: '+' },
-  { label: 'Branches', value: 10, suffix: '+' },
+  { label: 'Regional Offices', value: 10, suffix: '+' },
+  { label: 'Branches', value: 40, suffix: '+' },
   { label: 'Districts Covered', value: 230, suffix: '+' },
 ]
 
