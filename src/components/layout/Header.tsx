@@ -1,6 +1,6 @@
 import { ChevronDown, Menu, Phone, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { mainNav } from '../../data/navigation'
 import { company, stats } from '../../data/site'
 import { ContactUsChip, ContactUsNav } from '../ui/ContactUsChip'
@@ -9,9 +9,11 @@ import { Logo } from '../ui/Logo'
 const clientStat = stats.find((s) => s.label === 'Unique Clients')
 
 export function Header() {
+  const location = useLocation()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [openDropdown, setOpenDropdown] = useState<string | null>(null)
+  const [mobileSection, setMobileSection] = useState<string | null>(null)
   const [topBarRevealed, setTopBarRevealed] = useState(false)
 
   useEffect(() => {
@@ -27,9 +29,22 @@ export function Header() {
     }
   }, [mobileOpen])
 
+  useEffect(() => {
+    setMobileOpen(false)
+    setMobileSection(null)
+    setOpenDropdown(null)
+  }, [location.pathname, location.hash])
+
   const clientLine = clientStat
     ? `${clientStat.value.toLocaleString('en-IN')}${clientStat.suffix} clients`
     : ''
+
+  const toggleMobileMenu = () => {
+    setMobileOpen((open) => {
+      if (open) setMobileSection(null)
+      return !open
+    })
+  }
 
   return (
     <>
@@ -64,7 +79,7 @@ export function Header() {
       </div>
 
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
+        className={`sticky top-0 z-50 transition-all duration-300 relative ${
           scrolled
             ? 'bg-white/95 backdrop-blur-xl shadow-2xl shadow-evs-navy/10 border-b border-slate-100'
             : 'bg-white/80 backdrop-blur-lg border-b border-slate-50'
@@ -131,9 +146,11 @@ export function Header() {
 
             <button
               type="button"
-              className="xl:hidden p-2 text-evs-navy"
-              onClick={() => setMobileOpen(!mobileOpen)}
+              className="xl:hidden inline-flex h-11 w-11 items-center justify-center rounded-lg text-evs-navy hover:bg-evs-cream focus:outline-none focus-visible:ring-2 focus-visible:ring-evs-gold"
+              onClick={toggleMobileMenu}
               aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
             >
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -141,34 +158,75 @@ export function Header() {
         </div>
 
         {mobileOpen && (
-          <div className="xl:hidden fixed inset-0 top-[104px] md:top-16 bg-white z-40 overflow-y-auto pb-8">
+          <>
+          <div
+            className="xl:hidden absolute left-0 right-0 top-full h-screen bg-evs-navy/40 backdrop-blur-sm z-[80]"
+            onClick={() => {
+              setMobileOpen(false)
+              setMobileSection(null)
+            }}
+            aria-hidden="true"
+          />
+          <div
+            id="mobile-navigation"
+            className="xl:hidden absolute left-0 right-0 top-full z-[90] max-h-[calc(100vh-4rem)] overflow-y-auto bg-white pb-8 shadow-2xl border-t border-slate-100"
+          >
             <nav className="px-4 py-4 space-y-2">
+              <Link
+                to="/"
+                className="block py-3 font-semibold text-evs-navy border-b border-slate-100"
+                onClick={() => {
+                  setMobileOpen(false)
+                  setMobileSection(null)
+                }}
+              >
+                Home
+              </Link>
               {mainNav.map((item) =>
                 item.children ? (
-                  <details key={item.label} className="group border-b border-slate-100 pb-2">
-                    <summary className="flex items-center justify-between py-3 font-semibold text-evs-navy cursor-pointer list-none">
+                  <div key={item.label} className="border-b border-slate-100 pb-2">
+                    <button
+                      type="button"
+                      className="flex w-full items-center justify-between py-3 text-left font-semibold text-evs-navy"
+                      onClick={() =>
+                        setMobileSection((current) => (current === item.label ? null : item.label))
+                      }
+                      aria-expanded={mobileSection === item.label}
+                    >
                       {item.label}
-                      <ChevronDown className="w-5 h-5 group-open:rotate-180 transition-transform" />
-                    </summary>
-                    <div className="pl-3 pb-2 space-y-1">
-                      {item.children.map((child) => (
-                        <Link
-                          key={child.href}
-                          to={child.href}
-                          className="block py-2 text-sm text-evs-slate hover:text-evs-teal"
-                          onClick={() => setMobileOpen(false)}
-                        >
-                          {child.label}
-                        </Link>
-                      ))}
-                    </div>
-                  </details>
+                      <ChevronDown
+                        className={`w-5 h-5 transition-transform ${
+                          mobileSection === item.label ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </button>
+                    {mobileSection === item.label && (
+                      <div className="pl-3 pb-2 space-y-1">
+                        {item.children.map((child) => (
+                          <Link
+                            key={child.href}
+                            to={child.href}
+                            className="block rounded-lg px-3 py-2 text-sm text-evs-slate hover:bg-evs-cream hover:text-evs-navy"
+                            onClick={() => {
+                              setMobileOpen(false)
+                              setMobileSection(null)
+                            }}
+                          >
+                            {child.label}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 ) : (
                   <Link
                     key={item.label}
                     to={item.href!}
                     className="block py-3 font-semibold text-evs-navy border-b border-slate-100"
-                    onClick={() => setMobileOpen(false)}
+                    onClick={() => {
+                      setMobileOpen(false)
+                      setMobileSection(null)
+                    }}
                   >
                     {item.label}
                   </Link>
@@ -179,13 +237,17 @@ export function Header() {
                 <Link
                   to="/contact"
                   className="block text-center text-xs text-evs-slate mt-3 hover:text-evs-teal"
-                  onClick={() => setMobileOpen(false)}
+                  onClick={() => {
+                    setMobileOpen(false)
+                    setMobileSection(null)
+                  }}
                 >
                   Or send an enquiry form
                 </Link>
               </div>
             </nav>
           </div>
+          </>
         )}
       </header>
     </>
